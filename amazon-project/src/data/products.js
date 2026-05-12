@@ -1,0 +1,160 @@
+const products = [
+  {
+    id: 1,
+    title: "Sony WH-1000XM5 Wireless Noise-Cancelling Headphones",
+    price: 299.99,
+    rating: 4.8,
+    category: "Electronics",
+    image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300&q=80",
+    description:
+      "Industry-leading noise cancellation with 30-hour battery life, multipoint connection, and crystal-clear hands-free calling.",
+  },
+  {
+    id: 2,
+    title: "Apple Watch Series 9 (GPS, 45mm) — Midnight Aluminium",
+    price: 429.0,
+    rating: 4.7,
+    category: "Electronics",
+    image: "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=300&q=80",
+    description:
+      "Advanced health sensors, crash detection, and an always-on Retina display. Up to 18 hours of battery life.",
+  },
+  {
+    id: 3,
+    title: "Logitech MX Keys Advanced Wireless Illuminated Keyboard",
+    price: 109.99,
+    rating: 4.6,
+    category: "Electronics",
+    image: "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=300&q=80",
+    description:
+      "Smart illumination that adapts to your hands, comfortable spherically-dished keys, and Easy-Switch for up to 3 devices.",
+  },
+  {
+    id: 4,
+    title: 'Samsung 65" Class QLED 4K Q80C Smart TV (2024)',
+    price: 1097.99,
+    rating: 4.5,
+    category: "Electronics",
+    image: "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=300&q=80",
+    description:
+      "Quantum HDR+, Neural Quantum Processor 4K, Anti-Reflection screen, and built-in Alexa & Google Assistant.",
+  },
+  {
+    id: 5,
+    title: "The North Face Men's Antora Waterproof Rain Jacket",
+    price: 89.95,
+    rating: 4.4,
+    category: "Clothing",
+    image: "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=300&q=80",
+    description:
+      "Fully seam-sealed DryVent 2.5L shell with adjustable hood and hem. Packable into its own chest pocket.",
+  },
+  {
+    id: 6,
+    title: "Hydro Flask 32 oz Wide Mouth Water Bottle with Flex Cap",
+    price: 44.95,
+    rating: 4.8,
+    category: "Kitchen & Home",
+    image: "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=300&q=80",
+    description:
+      "TempShield double-wall insulation keeps drinks cold up to 24 hrs or hot up to 12 hrs. BPA-free & dishwasher safe.",
+  },
+  {
+    id: 7,
+    title: "BenQ e-Reading LED Desk Lamp with USB Charging Port",
+    price: 59.99,
+    rating: 4.5,
+    category: "Kitchen & Home",
+    image: "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=300&q=80",
+    description:
+      "Auto-dimming ambient light sensor, flicker-free, and 5 colour temperatures. Perfect for home offices.",
+  },
+  {
+    id: 8,
+    title: "Atomic Habits — James Clear (Paperback)",
+    price: 14.99,
+    rating: 4.9,
+    category: "Books",
+    image: "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=300&q=80",
+    description:
+      "The #1 New York Times bestseller. A proven framework for building good habits and breaking bad ones.",
+  },
+  {
+    id: 9,
+    title: "Nike Dri-FIT Men's Training T-Shirt",
+    price: 34.99,
+    rating: 4.5,
+    category: "Clothing",
+    image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&q=80",
+    description: "Lightweight, sweat-wicking fabric for gym and everyday wear.",
+  },
+  {
+    id: 10,
+    title: "Levi's 501 Original Fit Men's Jeans",
+    price: 79.5,
+    rating: 4.6,
+    category: "Clothing",
+    image: "https://images.unsplash.com/photo-1542272604-787c3835535d?w=300&q=80",
+    description: "Classic straight-leg denim with button fly and iconic styling.",
+  },
+  {
+    id: 11,
+    title: "Adidas Ultraboost Light Running Shoes",
+    price: 189.99,
+    rating: 4.7,
+    category: "Clothing",
+    image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300&q=80",
+    description: "Responsive Boost midsole and breathable knit upper for daily miles.",
+  },
+  {
+    id: 12,
+    title: "Instant Pot Duo 7-in-1 Electric Pressure Cooker (6 Qt)",
+    price: 99.95,
+    rating: 4.8,
+    category: "Kitchen & Home",
+    image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=300&q=80",
+    description: "Pressure cook, slow cook, rice, steam, sauté, yogurt, and warmer.",
+  },
+  {
+    id: 13,
+    title: "Rubbermaid Brilliance Food Storage Set (22-Piece)",
+    price: 49.99,
+    rating: 4.6,
+    category: "Kitchen & Home",
+    image: "https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?w=300&q=80",
+    description: "Leak-proof, stackable containers with crystal-clear lids.",
+  },
+  {
+    id: 14,
+    title: "The Psychology of Money — Morgan Housel",
+    price: 16.99,
+    rating: 4.8,
+    category: "Books",
+    image: "https://images.unsplash.com/photo-1589998059171-988d887df646?w=300&q=80",
+    description: "Timeless lessons on wealth, greed, and happiness.",
+  },
+  {
+    id: 15,
+    title: "Where the Crawdads Sing — Delia Owens",
+    price: 12.99,
+    rating: 4.7,
+    category: "Books",
+    image: "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=300&q=80",
+    description: "A coming-of-age mystery set in the marshes of North Carolina.",
+  },
+  {
+    id: 16,
+    title: "Sapiens: A Brief History of Humankind — Yuval Noah Harari",
+    price: 18.99,
+    rating: 4.6,
+    category: "Books",
+    image: "https://images.unsplash.com/photo-1524578271613-d550eacf6090?w=300&q=80",
+    description: "A sweeping narrative of how Homo sapiens came to dominate Earth.",
+  },
+];
+
+export const productCategories = [
+  ...new Set(products.map((p) => p.category)),
+];
+
+export default products;
